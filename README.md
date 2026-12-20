@@ -10,7 +10,7 @@ Point at a word, press **⌥Q**, read the translation, and one click turns it in
 ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-000000?logo=apple)
 ![Free](https://img.shields.io/badge/price-free-brightgreen)
 
-### [⬇ Download for macOS](https://github.com/Lskate/CatchUp-mac/releases/latest/download/CatchUp-mac.dmg) · [All releases](https://github.com/Lskate/CatchUp-mac/releases) · [Website](https://catchup-app.github.io/) · [Docs](https://catchup-app.github.io/docs/#install-mac)
+### [⬇ Download for macOS](https://github.com/Lskate/CatchUp-mac/releases/latest/download/CatchUp-mac.dmg) · [All releases](https://github.com/Lskate/CatchUp-mac/releases) · [Website](https://catchup-app.github.io/) · [Docs](https://catchup-app.github.io/docs/#install-mac) · [Discord](https://discord.gg/srXpB7dmvR)
 
 </div>
 
@@ -71,6 +71,8 @@ Download the new `CatchUp-mac.dmg` and drag CatchUp into Applications again, rep
 ## Feedback
 
 Found a bug or a word that wasn't recognised? Open an [issue](https://github.com/Lskate/CatchUp-mac/issues) and attach a screenshot.
+
+Questions, bug reports and ideas: [join our Discord](https://discord.gg/srXpB7dmvR) — there's a #help-mac channel.
 
 If CatchUp helps you, give the repository a ⭐ so other learners can find it.
 
