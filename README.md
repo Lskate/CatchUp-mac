@@ -70,9 +70,7 @@ Download the new `CatchUp-mac.dmg` and drag CatchUp into Applications again, rep
 
 ## Feedback
 
-Found a bug or a word that wasn't recognised? Open an [issue](https://github.com/Lskate/CatchUp-mac/issues) and attach a screenshot.
-
-Questions, bug reports and ideas: [join our Discord](https://discord.gg/srXpB7dmvR) — there's a #help-mac channel.
+Questions, a bug, or a word that wasn't recognised? Ask in our [Discord](https://discord.gg/srXpB7dmvR) (there's a #help-mac channel) or open an [issue](https://github.com/Lskate/CatchUp-mac/issues), and attach a screenshot.
 
 If CatchUp helps you, give the repository a ⭐ so other learners can find it.
 
