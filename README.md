@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Lskate/CatchUp/main/docs/catchup-mascot.png" width="120" alt="CatchUp">
+<img src="https://raw.githubusercontent.com/Lskate/CatchUp/main/docs/catchup-welcome.gif" width="360" alt="CatchUp: the tomato mascot says welcome in seven languages">
 
 # CatchUp for macOS
 
